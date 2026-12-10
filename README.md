@@ -46,19 +46,20 @@ A bronze nunca é alterada, e a silver e as gold usam `CREATE OR REPLACE TABLE`,
 ## Estrutura do repositório
 
 ```text
-bronze/
-  exploracao_bronze.sql          Exploração e validação da bronze
-silver/
-  silver_vgsales.sql             Tratamento da bronze
-gold/
-  gold_vendas_plataforma.sql
-  gold_vendas_ano.sql
-  gold_vendas_genero_regiao.sql
-  gold_vendas_publisher.sql
-  gold_jogo_mais_vendido_ano.sql
 docs/
-  contrato_silver_vgsales.md     Contrato de dados e critérios de aceite
-  dashboard.png                  Print do dashboard
+  contrato_silver_vgsales.md       Contrato de dados e critérios de aceite
+  dashboard.png                    Print do dashboard
+medalhao/
+  bronze/
+    exploracao_bronze.sql          Exploração e validação da bronze
+  silver/
+    silver_vgsales.sql             Tratamento da bronze
+  gold/
+    gold_vendas_plataforma.sql
+    gold_vendas_ano.sql
+    gold_vendas_genero_regiao.sql
+    gold_vendas_publisher.sql
+    gold_jogo_mais_vendido_ano.sql
 ```
 
 ## Documentação
@@ -78,7 +79,7 @@ Além disso, 270 jogos não têm ano e 58 não têm publisher. Eles ficam na sil
 
 1. Baixe o `vgsales.csv` no [Video Game Sales](https://www.kaggle.com/datasets/gregorut/videogamesales), do Kaggle
 2. No Databricks Free Edition, use **Add or upload data** para criar a tabela `bronze_vgsales` a partir do CSV
-3. Rode `silver/silver_vgsales.sql` e depois os cinco arquivos da pasta `gold`
+3. Rode `medalhao/silver/silver_vgsales.sql` e depois os cinco arquivos da pasta `medalhao/gold`
 4. Crie o dashboard sobre as tabelas gold
 
 ## Tecnologias
