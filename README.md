@@ -49,6 +49,7 @@ A bronze nunca é alterada, e a silver e as gold usam `CREATE OR REPLACE TABLE`,
 docs/
   contrato_silver_vgsales.md       Contrato de dados e critérios de aceite
   dashboard.png                    Print do dashboard
+  requisitos.md                    Requisitos, Definition of Ready e Definition of Done
 medalhao/
   bronze/
     exploracao_bronze.sql          Exploração e validação da bronze
@@ -64,14 +65,14 @@ medalhao/
 
 ## Documentação
 
-- **Contrato de dados da silver:** dono, consumidores, esquema, SLA, regras de qualidade, acesso e política de mudança
-- **Critérios de aceite:** 9 regras para a silver (S1 a S9) e 6 para as gold (G1 a G6), cada uma com um jeito de validar em SQL
-- **Requisitos:** RF01 a RF08, mais requisitos não funcionais (custo zero, bronze imutável, tabelas reprocessáveis e padrão de nomes)
-- **Definition of Ready e Definition of Done:** checklists para um item entrar em desenvolvimento e para ser considerado entregue
+- **[Contrato de dados da silver](docs/contrato_silver_vgsales.md):** dono, consumidores, esquema, SLA, regras de qualidade, acesso e política de mudança
+- **[Critérios de aceite](docs/contrato_silver_vgsales.md#critérios-de-aceite):** 9 regras para a silver (S1 a S9) e 6 para as gold (G1 a G6), cada uma com um jeito de validar em SQL
+- **[Requisitos](docs/requisitos.md#requisitos):** RF01 a RF08, mais requisitos não funcionais (custo zero, bronze imutável, tabelas reprocessáveis e padrão de nomes)
+- **[Definition of Ready](docs/requisitos.md#definition-of-ready) e [Definition of Done](docs/requisitos.md#definition-of-done):** checklists para um item entrar em desenvolvimento e para ser considerado entregue
 
 ## Limitações conhecidas da fonte
 
-A base vai até cerca de 2016, mas há um jogo de 2017 (Phantasy Star Online 2, 0,03 milhão de cópias) e um de 2020 (Imagine: Makeup Artist, Nintendo DS, 0,29 milhão de cópias). É provável que sejam erros da fonte, que não pode ser corrigida por este projeto. O dado foi mantido nas tabelas e o dashboard filtra os anos até 2016.
+A base vai até cerca de 2016, mas há dois jogos de 2017 (Phantasy Star Online 2, no PS4 e no PS Vita, e Brothers Conflict: Precious Baby, no PS Vita; somados, 0,05 milhão de cópias) e um de 2020 (Imagine: Makeup Artist, Nintendo DS, 0,29 milhão de cópias). É provável que sejam erros da fonte, que não pode ser corrigida por este projeto. O dado foi mantido nas tabelas e o dashboard filtra os anos até 2016.
 
 Além disso, 270 jogos não têm ano e 58 não têm publisher. Eles ficam na silver com valor nulo, e as gold por ano ignoram os jogos sem ano.
 
