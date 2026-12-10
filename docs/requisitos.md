@@ -11,7 +11,7 @@
 | RF05 | Criar a gold de vendas por gênero e região | Feito |
 | RF06 | Criar a gold de vendas por publisher | Feito |
 | RF07 | Montar o dashboard com as visões de plataforma, jogos por ano, gênero, publisher e região | Feito |
-| RF08 | Versionar queries e documentação no GitHub, com README e prints do dashboard | Em andamento |
+| RF08 | Versionar queries e documentação no GitHub, com README e prints do dashboard | Feito |
 
 ## Requisitos não funcionais
 
